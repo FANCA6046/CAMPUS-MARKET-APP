@@ -1,0 +1,522 @@
+{
+  "source": "ChatGPT Image Aug 13, 2026, 02_44_12 PM (1).png",
+  "note": "Assets are transparent PNG crops from the supplied RGBA sprite sheet. Crops are native resolution; no upscaling applied.",
+  "assets": [
+    {
+      "file": "branding/campus-market-logo.png",
+      "width": 314,
+      "height": 151,
+      "description": "Full Campus Market logo/wordmark",
+      "source_bbox": [
+        18,
+        25,
+        332,
+        176
+      ]
+    },
+    {
+      "file": "branding/campus-market-icon.png",
+      "width": 113,
+      "height": 132,
+      "description": "Campus Market bag/graduation icon",
+      "source_bbox": [
+        25,
+        32,
+        138,
+        164
+      ]
+    },
+    {
+      "file": "branding/app-icon-green.png",
+      "width": 126,
+      "height": 131,
+      "description": "Green app icon variant",
+      "source_bbox": [
+        340,
+        40,
+        466,
+        171
+      ]
+    },
+    {
+      "file": "branding/app-icon-white.png",
+      "width": 125,
+      "height": 131,
+      "description": "White app icon variant",
+      "source_bbox": [
+        470,
+        40,
+        595,
+        171
+      ]
+    },
+    {
+      "file": "hero/hero-students.png",
+      "width": 308,
+      "height": 250,
+      "description": "Hero illustration of two students",
+      "source_bbox": [
+        584,
+        5,
+        892,
+        255
+      ]
+    },
+    {
+      "file": "hero/shopping-bag-illustration.png",
+      "width": 222,
+      "height": 228,
+      "description": "Shopping bag/product illustration",
+      "source_bbox": [
+        885,
+        18,
+        1107,
+        246
+      ]
+    },
+    {
+      "file": "hero/student-shield.png",
+      "width": 202,
+      "height": 240,
+      "description": "Verified student illustration",
+      "source_bbox": [
+        1098,
+        10,
+        1300,
+        250
+      ]
+    },
+    {
+      "file": "hero/sell-your-items-card.png",
+      "width": 237,
+      "height": 180,
+      "description": "Sell your items promotional card",
+      "source_bbox": [
+        1295,
+        42,
+        1532,
+        222
+      ]
+    },
+    {
+      "file": "products/airpods-left.png",
+      "width": 235,
+      "height": 211,
+      "description": "Wireless earbuds product",
+      "source_bbox": [
+        55,
+        432,
+        290,
+        643
+      ]
+    },
+    {
+      "file": "products/calculus-textbook.png",
+      "width": 195,
+      "height": 200,
+      "description": "Calculus textbook product",
+      "source_bbox": [
+        310,
+        442,
+        505,
+        642
+      ]
+    },
+    {
+      "file": "products/airpods-right.png",
+      "width": 200,
+      "height": 195,
+      "description": "Wireless earbuds product",
+      "source_bbox": [
+        535,
+        445,
+        735,
+        640
+      ]
+    },
+    {
+      "file": "products/backpack.png",
+      "width": 205,
+      "height": 213,
+      "description": "Blue backpack product",
+      "source_bbox": [
+        790,
+        432,
+        995,
+        645
+      ]
+    },
+    {
+      "file": "products/jbl-speaker.png",
+      "width": 245,
+      "height": 175,
+      "description": "Portable speaker product",
+      "source_bbox": [
+        1005,
+        470,
+        1250,
+        645
+      ]
+    },
+    {
+      "file": "products/laptop.png",
+      "width": 253,
+      "height": 207,
+      "description": "Laptop product",
+      "source_bbox": [
+        1245,
+        438,
+        1498,
+        645
+      ]
+    },
+    {
+      "file": "illustrations/campus-building.png",
+      "width": 325,
+      "height": 213,
+      "description": "Campus building illustration",
+      "source_bbox": [
+        15,
+        635,
+        340,
+        848
+      ]
+    },
+    {
+      "file": "illustrations/decorative-leaves.png",
+      "width": 240,
+      "height": 205,
+      "description": "Decorative leaf illustration",
+      "source_bbox": [
+        345,
+        645,
+        585,
+        850
+      ]
+    },
+    {
+      "file": "illustrations/verified-shield.png",
+      "width": 115,
+      "height": 140,
+      "description": "Verified shield illustration",
+      "source_bbox": [
+        590,
+        665,
+        705,
+        805
+      ]
+    },
+    {
+      "file": "illustrations/student-standing.png",
+      "width": 155,
+      "height": 200,
+      "description": "Student standing illustration",
+      "source_bbox": [
+        755,
+        650,
+        910,
+        850
+      ]
+    },
+    {
+      "file": "illustrations/student-phone.png",
+      "width": 180,
+      "height": 220,
+      "description": "Student with phone illustration",
+      "source_bbox": [
+        915,
+        635,
+        1095,
+        855
+      ]
+    },
+    {
+      "file": "illustrations/student-yellow.png",
+      "width": 170,
+      "height": 220,
+      "description": "Student in yellow hoodie illustration",
+      "source_bbox": [
+        1110,
+        635,
+        1280,
+        855
+      ]
+    },
+    {
+      "file": "illustrations/sell-items-card-bottom.png",
+      "width": 255,
+      "height": 200,
+      "description": "Sell items card with backpack/books",
+      "source_bbox": [
+        1270,
+        635,
+        1525,
+        835
+      ]
+    },
+    {
+      "file": "categories/books.png",
+      "width": 100,
+      "height": 99,
+      "description": "Books category tile",
+      "source_bbox": [
+        255,
+        316,
+        355,
+        415
+      ]
+    },
+    {
+      "file": "categories/electronics.png",
+      "width": 100,
+      "height": 99,
+      "description": "Electronics category tile",
+      "source_bbox": [
+        375,
+        316,
+        475,
+        415
+      ]
+    },
+    {
+      "file": "categories/fashion.png",
+      "width": 105,
+      "height": 99,
+      "description": "Fashion category tile",
+      "source_bbox": [
+        495,
+        316,
+        600,
+        415
+      ]
+    },
+    {
+      "file": "categories/home-living.png",
+      "width": 115,
+      "height": 99,
+      "description": "Home & Living category tile",
+      "source_bbox": [
+        615,
+        316,
+        730,
+        415
+      ]
+    },
+    {
+      "file": "categories/sports.png",
+      "width": 115,
+      "height": 99,
+      "description": "Sports category tile",
+      "source_bbox": [
+        755,
+        316,
+        870,
+        415
+      ]
+    },
+    {
+      "file": "categories/transportation.png",
+      "width": 115,
+      "height": 99,
+      "description": "Transportation category tile",
+      "source_bbox": [
+        885,
+        316,
+        1000,
+        415
+      ]
+    },
+    {
+      "file": "categories/beauty.png",
+      "width": 120,
+      "height": 99,
+      "description": "Beauty category tile",
+      "source_bbox": [
+        1015,
+        316,
+        1135,
+        415
+      ]
+    },
+    {
+      "file": "categories/services.png",
+      "width": 120,
+      "height": 99,
+      "description": "Services category tile",
+      "source_bbox": [
+        1150,
+        316,
+        1270,
+        415
+      ]
+    },
+    {
+      "file": "categories/more.png",
+      "width": 115,
+      "height": 99,
+      "description": "More category tile",
+      "source_bbox": [
+        1280,
+        316,
+        1395,
+        415
+      ]
+    },
+    {
+      "file": "payments/visa.png",
+      "width": 92,
+      "height": 52,
+      "description": "Visa payment logo",
+      "source_bbox": [
+        400,
+        855,
+        492,
+        907
+      ]
+    },
+    {
+      "file": "payments/mastercard.png",
+      "width": 100,
+      "height": 60,
+      "description": "Mastercard payment logo",
+      "source_bbox": [
+        495,
+        850,
+        595,
+        910
+      ]
+    },
+    {
+      "file": "payments/paypal.png",
+      "width": 100,
+      "height": 60,
+      "description": "PayPal payment logo",
+      "source_bbox": [
+        590,
+        850,
+        690,
+        910
+      ]
+    },
+    {
+      "file": "payments/status-available.png",
+      "width": 110,
+      "height": 50,
+      "description": "Available status pill",
+      "source_bbox": [
+        695,
+        855,
+        805,
+        905
+      ]
+    },
+    {
+      "file": "payments/status-pending.png",
+      "width": 115,
+      "height": 50,
+      "description": "Pending status pill",
+      "source_bbox": [
+        815,
+        855,
+        930,
+        905
+      ]
+    },
+    {
+      "file": "payments/status-sold.png",
+      "width": 110,
+      "height": 55,
+      "description": "Sold status pill",
+      "source_bbox": [
+        940,
+        855,
+        1050,
+        910
+      ]
+    },
+    {
+      "file": "payments/status-verified.png",
+      "width": 125,
+      "height": 55,
+      "description": "Verified status pill",
+      "source_bbox": [
+        1060,
+        855,
+        1185,
+        910
+      ]
+    },
+    {
+      "file": "app-store/google-play.png",
+      "width": 185,
+      "height": 68,
+      "description": "Google Play badge",
+      "source_bbox": [
+        785,
+        925,
+        970,
+        993
+      ]
+    },
+    {
+      "file": "app-store/apple-app-store.png",
+      "width": 195,
+      "height": 68,
+      "description": "Apple App Store badge",
+      "source_bbox": [
+        990,
+        925,
+        1185,
+        993
+      ]
+    },
+    {
+      "file": "ui/rating-stars.png",
+      "width": 190,
+      "height": 50,
+      "description": "Five-star rating graphic",
+      "source_bbox": [
+        1305,
+        260,
+        1495,
+        310
+      ]
+    },
+    {
+      "file": "ui/chat-bubbles.png",
+      "width": 330,
+      "height": 185,
+      "description": "Chat conversation UI graphic",
+      "source_bbox": [
+        1205,
+        835,
+        1535,
+        1020
+      ]
+    },
+    {
+      "file": "ui/bottom-navigation-icons.png",
+      "width": 310,
+      "height": 178,
+      "description": "Bottom navigation icon set",
+      "source_bbox": [
+        15,
+        845,
+        325,
+        1023
+      ]
+    },
+    {
+      "file": "ui/search-bar.png",
+      "width": 355,
+      "height": 55,
+      "description": "Search bar UI graphic",
+      "source_bbox": [
+        390,
+        955,
+        745,
+        1010
+      ]
+    }
+  ]
+}
